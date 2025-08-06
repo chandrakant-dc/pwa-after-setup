@@ -6,6 +6,9 @@ import App from './App.tsx'
 import APIList from './components/APIList.tsx'
 import ImagePage from './components/ImagePage.tsx'
 import { HeroUIProvider } from "@heroui/react";
+import { registerSW } from 'virtual:pwa-register';
+
+registerSW();
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
